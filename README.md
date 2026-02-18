@@ -1,4 +1,5 @@
 🚗 Car Price Prediction – Regression Model
+
 📌 Project Overview
 
 This project focuses on predicting the selling price of used cars using Machine Learning regression techniques. The dataset was extracted from the Cars24 website using web scraping techniques and processed for predictive modeling.
