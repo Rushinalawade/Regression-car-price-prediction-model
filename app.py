@@ -1,5 +1,4 @@
 from flask import Flask, render_template, request
-import json
 import predicts
 import pandas as pd
 
@@ -20,7 +19,7 @@ def predict():
         'bodytype': request.form['bodytype'],
         'model_year': int(request.form['model_year']),
         'kilometer': int(request.form['kilometer']),
-        'owners_ordi': int(request.form['owners_ordi']),
+        'numberofowners': int(request.form['numberofowners']),
         'tranmission': request.form['tranmission'],
         'fueltype': request.form['fueltype'],
         'seatingcapacity': int(request.form['seatingcapacity'])
